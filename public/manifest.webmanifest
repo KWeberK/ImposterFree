@@ -1,0 +1,17 @@
+{
+  "name": "IMPOSTER – Party-Wortspiel",
+  "short_name": "IMPOSTER",
+  "description": "Das klassische Imposter Party-Spiel mit Hint-Wort, Pro-Kategorien und Custom-Wörterlisten.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070812",
+  "theme_color": "#070812",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
